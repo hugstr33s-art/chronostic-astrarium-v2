@@ -18,7 +18,7 @@ python quickstart_verify.py
 
 ## Documentation & Related Repositories
 - **v2.3.0 User Manual:** [`docs/Astrarium_v2_USER_MANUAL.md`](docs/Astrarium_v2_USER_MANUAL.md)
-- **Guardian-Angel & Subtools Suite (Perinatal, NICU, Fetal, Pediatric Night-Watch, Heart-Watch):** https://github.com/hugstr33s-art/guardian-angel
+- **Guardian-Angel v1.0.0 Biomedical Research Suite (2-Tier Meta-Supervisor, Perinatal/NICU, Night-Watch, Heart-Watch, Breath-Watch, Sepsis-Watch):** https://github.com/hugstr33s-art/guardian-angel
 - **Open-Source Watchmaker v9.2 Core:** https://github.com/hugstr33s-art/watchmaker-time-irreversibility
 
 ## Research Prototype Notice
