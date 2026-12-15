@@ -25,3 +25,6 @@ python quickstart_verify.py
 Chronostic Astrarium v2.3.0 is strictly a mathematical research prototype — not a clinical or medical device.
 
 **Authors / Credits:** Christopher Daniel Kelley, Soren, and Kestrel.
+
+## Evolution: Chronostic Astrarium v4 — Helic Edition (`4.0.0rc1`)
+Unmodified sealed `AstrariumV2` v2.3.0 (`2.3.0-hepta-sphere`, 84 clocks) serves as the native vertex engine inside **Chronostic Astrarium v4 — Helic Edition** (`4` Counterpoints × `12` icosahedral vertices × `84` clocks = `4,032` coupled live clocks with indirect apex `D` recovery to `10^-14`–`10^-15`), verified on Linux x86_64 CPU across real PhysioNet BIDMC ICU (`12 + 1` `9,072`-clock Guardian-Angel grouping) and industrial SKAB fault benchmarks.
