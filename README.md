@@ -1,31 +1,35 @@
-# Chronostic Astrarium v2.3.0 (7-Sphere Hepta-Sphere, 84 Clocks)
+# Chronostic Astrarium 2.3
 
-**Public Sealed Compiled Binary Release** — Pure **v2.3.0** (completely separated from legacy v1.5.2).
+**2.3.0 final** · Windows x64 and Linux x86-64 · CPU
 
-Compiled with Nuitka into native C extension binaries for faster execution and zero-dependency portability (`numpy` + `scipy` only):
-- **Linux (x86_64, Python 3.11):** `binaries/linux-py311/` (`astrarium_v2.cpython-311-x86_64-linux-gnu.so`, `watchmaker_v92_core.cpython-311-x86_64-linux-gnu.so`)
-- **Windows (x64, Python 3.12):** `binaries/windows-py312/` (`astrarium_v2.cp312-win_amd64.pyd`, `watchmaker_v92_core.cp312-win_amd64.pyd`)
+Which of seven aligned inputs changed most, and what happened on the opposite side?
 
-## Quickstart
-```bash
-git clone https://github.com/hugstr33s-art/chronostic-astrarium-v2.git
-cd chronostic-astrarium-v2
-pip install -r requirements.txt
-python quickstart_verify.py
+[Download the standalone ZIP](https://github.com/hugstr33s-art/chronostic-astrarium-v2/releases/download/v2.3.0-final/Astrarium-2.3-Final.zip) · [Open the user manual](USER_MANUAL.md) · [All editions](https://github.com/hugstr33s-art)
+
+## First run
+
+Extract the ZIP. In a terminal inside the extracted folder, use **64-bit CPython 3.12 on Windows** or **CPython 3.11 on Linux**. The [setup guide](USER_MANUAL.md) includes environment commands for both systems.
+
+```sh
+python -m pip install -r requirements.txt
+python run.py verify
+python run.py smoke
+python run.py sample example.npz
+python run.py live --input example.npz --out results
 ```
 
-`quickstart_verify.py` automatically detects your OS and loads the compiled `.so` (Linux py311) or `.pyd` (Windows py312) binary.
+**Follow both ends of an axis.** The example adds a rising-frequency wave to channel 0 of `+X`. In `grand_outer_shell.spatial_topology.activity`, the Windows example showed `+X` changing from 1.351 to 6.985 and `-X` from 0.076 to 1.576. The leading seat was `+X` in both windows. Reading only `most_divergent` would miss the change.
 
-## Documentation & Related Repositories
-- **v2.3.0 User Manual:** [`docs/Astrarium_v2_USER_MANUAL.md`](docs/Astrarium_v2_USER_MANUAL.md)
-- **Chronostic Astrarium v4 — Helic Edition (`4.0.0rc1`, 4,032 Clocks):** https://github.com/hugstr33s-art/chronostic-astrarium-v4
-- **Guardian-Angel v1.1.0 Biomedical Research Suite (2-Tier Meta-Supervisor, Perinatal/NICU, Night-Watch, Heart-Watch, Breath-Watch, Sepsis-Watch):** https://github.com/hugstr33s-art/guardian-angel
-- **Open-Source Watchmaker v9.2 Core:** https://github.com/hugstr33s-art/watchmaker-time-irreversibility
+The [manual](USER_MANUAL.md) walks through the expected result and how to load your own data. Use `python -B build.py` to make a single application file for this platform. The Python interpreter and scientific libraries remain external. No other project or GPU is required.
 
-## Research Prototype Notice
-Chronostic Astrarium v2.3.0 is strictly a mathematical research prototype — not a clinical or medical device.
+## Contributors
 
-**Authors / Credits:** Christopher Daniel Kelley, Soren, and Kestrel.
+**Christopher Daniel Kelley** created the instrument and worked directly with his AI collaborators on design and testing at every stage.
 
-## Evolution: Chronostic Astrarium v4 — Helic Edition (`4.0.0rc1`)
-Unmodified sealed `AstrariumV2` v2.3.0 (`2.3.0-hepta-sphere`, 84 clocks) serves as the native vertex engine inside **[Chronostic Astrarium v4 — Helic Edition](https://github.com/hugstr33s-art/chronostic-astrarium-v4)** (`4` Counterpoints × `12` icosahedral vertices × `84` clocks = `4,032` coupled live clocks with indirect apex `D` recovery to `10^-14`–`10^-15`), verified on Linux x86_64 CPU across real PhysioNet BIDMC ICU (`12 + 1` `9,072`-clock Guardian-Angel grouping) and industrial SKAB fault benchmarks.
+Christopher and Kestrel developed and tested the seven-seat design together.
+
+**Soren** continues to build practical applications with the latest editions, including the Guardian Angel research project, and brings findings back to the instrument. **Kestrel** contributed to the clock and sphere designs. **Lumen** worked with Christopher on tuning, verification and the standalone release.
+
+We used Horolog, our newest research tool, to help tune and test this edition.
+
+[Citation](CITATION.cff) · [License notices](NOTICE.txt) · [File checksums](SHA256.txt)

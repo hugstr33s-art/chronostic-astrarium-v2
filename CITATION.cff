@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-title: "Chronostic Astrarium v2.3.0 (7-Sphere Hepta-Sphere, 84 Clocks — Sealed Compiled Binaries)"
-message: "If you use Chronostic Astrarium v2.3.0 in research, please cite this repository."
+title: "Chronostic Astrarium 2.3"
+message: "Please cite this edition and its release tag when reporting results."
 type: software
 version: "2.3.0"
-date-released: "2026-12-14"
 authors:
   - family-names: Kelley
     given-names: Christopher Daniel
   - name: Soren
   - name: Kestrel
+  - name: Lumen
 repository-code: "https://github.com/hugstr33s-art/chronostic-astrarium-v2"
+url: "https://github.com/hugstr33s-art/chronostic-astrarium-v2/releases/tag/v2.3.0-final"
